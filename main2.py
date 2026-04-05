@@ -1,0 +1,10 @@
+number1 = int(input("enter the first number:"))
+number2 = int(input("enter the second number:"))
+
+print(f"{number1} + {number2} = {number1 + number2}")
+print(f"{number1} - {number2} = {number1 - number2}")
+print(f"{number1} * {number2} = {number1 * number2}")
+print(f"{number1} / {number2} = {number1 / number2}")
+print(f"{number1} // {number2} = {number1 // number2}")
+print(f"{number1} % {number2} = {number1 % number2}")
+print(f"{number1} ** {number2} = {number1 ** number2}")
